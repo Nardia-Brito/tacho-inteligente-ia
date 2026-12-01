@@ -129,7 +129,7 @@ Simulación del circuito: **[Wokwi](https://wokwi.com/projects/47130239098978713
 | Mobile host | $3.00 |
 | Sensor ultrasónico | $2.55 |
 | Cable micro-USB / USB-C | $2.50 |
-| **Total** | **$34.00** (≈ $6.80 por integrante) |
+| **Total** | **$34.00** |
 
 <sub>El ESP32 y la Raspberry Pi 5 no entran en este total.</sub>
 
